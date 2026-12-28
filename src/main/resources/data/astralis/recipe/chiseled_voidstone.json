@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "VSV",
+    "S S",
+    "VSV"
+  ],
+  "key": {
+    "V": "astralis:voidstone_bricks",
+    "S": "astralis:stardust"
+  },
+  "result": {
+    "id": "astralis:chiseled_voidstone",
+    "count": 4
+  }
+}

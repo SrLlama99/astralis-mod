@@ -1,0 +1,36 @@
+{
+  "parent": "astralis:root",
+  "display": {
+    "icon": {
+      "id": "astralis:astralite_chestplate"
+    },
+    "title": {
+      "translate": "advancements.astralis.astralite_armor.title"
+    },
+    "description": {
+      "translate": "advancements.astralis.astralite_armor.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "astralis:astralite_helmet"
+          },
+          {
+            "items": "astralis:astralite_chestplate"
+          },
+          {
+            "items": "astralis:astralite_leggings"
+          },
+          {
+            "items": "astralis:astralite_boots"
+          }
+        ]
+      }
+    }
+  }
+}

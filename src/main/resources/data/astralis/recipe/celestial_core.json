@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AVA",
+    "VNV",
+    "AVA"
+  ],
+  "key": {
+    "A": "astralis:astralite_ingot",
+    "V": "astralis:void_essence",
+    "N": "astralis:nebulite_block"
+  },
+  "result": {
+    "id": "astralis:celestial_core"
+  }
+}

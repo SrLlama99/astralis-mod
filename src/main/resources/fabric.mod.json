@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "astralis",
+	"version": "${version}",
+	"name": "Astralis: Echoes of the Astral Rift",
+	"description": "A cosmic fantasy expansion for Minecraft 26.2 featuring the Astral Rift dimension, 3 celestial biomes, custom creatures & boss, Astral Resonance energy, gravity & time manipulation, Starforge rituals, meteor showers, and starforged gear.",
+	"authors": [
+		"Rodrigo & Antigravity"
+	],
+	"license": "MIT",
+	"icon": "assets/astralis/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.astralis.AstralisMod"
+		],
+		"client": [
+			"com.astralis.client.AstralisModClient"
+		]
+	},
+	"mixins": [
+		"astralis.mixins.json",
+		{
+			"config": "astralis.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

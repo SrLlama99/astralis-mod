@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " F ",
+    "ANA",
+    " S "
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "A": "astralis:astralite_ingot",
+    "N": "astralis:nebulite_shard",
+    "S": "astralis:stardust"
+  },
+  "result": {
+    "id": "astralis:gravity_talisman"
+  }
+}

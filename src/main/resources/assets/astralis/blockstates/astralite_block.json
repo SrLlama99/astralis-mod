@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "astralis:block/astralite_block"
+    }
+  }
+}

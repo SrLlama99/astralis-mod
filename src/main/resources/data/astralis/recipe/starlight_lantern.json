@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "ISI",
+    "SNS",
+    "ISI"
+  ],
+  "key": {
+    "I": "minecraft:iron_nugget",
+    "S": "astralis:stardust",
+    "N": "astralis:nebulite_shard"
+  },
+  "result": {
+    "id": "astralis:starlight_lantern",
+    "count": 2
+  }
+}

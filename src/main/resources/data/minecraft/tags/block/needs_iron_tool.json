@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "astralis:astralite_ore",
+    "astralis:deepslate_astralite_ore",
+    "astralis:voidstone_astralite_ore",
+    "astralis:astralite_block",
+    "astralis:meteorite_rock",
+    "astralis:starforge_altar",
+    "astralis:gravity_anchor"
+  ]
+}

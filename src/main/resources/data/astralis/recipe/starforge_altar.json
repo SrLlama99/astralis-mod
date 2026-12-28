@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ASA",
+    "VNV",
+    "VVV"
+  ],
+  "key": {
+    "A": "astralis:astralite_ingot",
+    "S": "astralis:stardust",
+    "V": "astralis:voidstone_bricks",
+    "N": "minecraft:amethyst_block"
+  },
+  "result": {
+    "id": "astralis:starforge_altar"
+  }
+}

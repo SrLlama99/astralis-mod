@@ -1,0 +1,23 @@
+{
+  "parent": "astralis:starforge_altar",
+  "display": {
+    "icon": {
+      "id": "astralis:astral_key"
+    },
+    "title": {
+      "translate": "advancements.astralis.enter_astral_rift.title"
+    },
+    "description": {
+      "translate": "advancements.astralis.enter_astral_rift.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "entered_rift": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "astralis:astral_rift"
+      }
+    }
+  }
+}

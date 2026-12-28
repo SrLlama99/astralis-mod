@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "NN",
+    "NN"
+  ],
+  "key": {
+    "N": "astralis:nebulite_shard"
+  },
+  "result": {
+    "id": "astralis:nebulite_block"
+  }
+}

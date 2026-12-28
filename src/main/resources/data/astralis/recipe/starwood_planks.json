@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "astralis:starwood_log"
+  ],
+  "result": {
+    "id": "astralis:starwood_planks",
+    "count": 4
+  }
+}

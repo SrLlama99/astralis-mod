@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  N",
+    " A ",
+    "B  "
+  ],
+  "key": {
+    "N": "astralis:nebulite_shard",
+    "A": "astralis:astralite_ingot",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "astralis:starlight_staff"
+  }
+}

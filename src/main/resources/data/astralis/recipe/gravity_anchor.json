@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ANA",
+    "NVN",
+    "ANA"
+  ],
+  "key": {
+    "A": "astralis:astralite_ingot",
+    "N": "astralis:nebulite_shard",
+    "V": "astralis:voidstone_bricks"
+  },
+  "result": {
+    "id": "astralis:gravity_anchor"
+  }
+}

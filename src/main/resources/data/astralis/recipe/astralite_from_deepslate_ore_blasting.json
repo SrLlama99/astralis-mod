@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "experience": 1.2,
+  "cookingtime": 100,
+  "ingredient": "astralis:deepslate_astralite_ore",
+  "result": {
+    "id": "astralis:astralite_ingot"
+  }
+}

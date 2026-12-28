@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "astralis:block/starwood_log",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "astralis:block/starwood_log"
+    },
+    "axis=z": {
+      "model": "astralis:block/starwood_log",
+      "x": 90
+    }
+  }
+}

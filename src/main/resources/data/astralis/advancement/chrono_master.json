@@ -1,0 +1,27 @@
+{
+  "parent": "astralis:starforge_altar",
+  "display": {
+    "icon": {
+      "id": "astralis:chrono_hourglass"
+    },
+    "title": {
+      "translate": "advancements.astralis.chrono_master.title"
+    },
+    "description": {
+      "translate": "advancements.astralis.chrono_master.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "hourglass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "astralis:chrono_hourglass"
+          }
+        ]
+      }
+    }
+  }
+}

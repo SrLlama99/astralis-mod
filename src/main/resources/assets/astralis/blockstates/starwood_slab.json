@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "astralis:block/starwood_slab"
+    },
+    "type=top": {
+      "model": "astralis:block/starwood_slab_top"
+    },
+    "type=double": {
+      "model": "astralis:block/starwood_planks"
+    }
+  }
+}

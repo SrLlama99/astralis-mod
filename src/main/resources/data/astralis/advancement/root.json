@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "astralis:astralite_ingot"
+    },
+    "title": {
+      "translate": "advancements.astralis.root.title"
+    },
+    "description": {
+      "translate": "advancements.astralis.root.description"
+    },
+    "background": "astralis:block/voidstone_bricks",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "stardust": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "astralis:stardust",
+              "astralis:raw_astralite",
+              "astralis:astralite_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

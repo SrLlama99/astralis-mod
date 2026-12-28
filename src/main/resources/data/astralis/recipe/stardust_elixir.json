@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "astralis:stardust",
+    "astralis:starfruit",
+    "astralis:nebulite_shard"
+  ],
+  "result": {
+    "id": "astralis:stardust_elixir"
+  }
+}

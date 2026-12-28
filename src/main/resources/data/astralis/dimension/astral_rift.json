@@ -1,0 +1,16 @@
+{
+  "type": "astralis:astral_rift",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:checkerboard",
+      "scale": 3,
+      "biomes": [
+        "astralis:starlight_grove",
+        "astralis:void_spires",
+        "astralis:starfall_highlands"
+      ]
+    },
+    "settings": "astralis:astral_rift"
+  }
+}

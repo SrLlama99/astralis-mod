@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "astralis:block/astral_portal_ns"
+    },
+    "axis=z": {
+      "model": "astralis:block/astral_portal_ew"
+    }
+  }
+}

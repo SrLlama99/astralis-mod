@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "astralis:block/astral_turf_top",
+    "bottom": "astralis:block/astral_soil",
+    "side": "astralis:block/astral_turf_side"
+  }
+}

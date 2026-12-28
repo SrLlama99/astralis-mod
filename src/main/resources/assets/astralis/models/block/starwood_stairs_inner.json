@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "astralis:block/starwood_planks",
+    "top": "astralis:block/starwood_planks",
+    "side": "astralis:block/starwood_planks"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PPP"
+  ],
+  "key": {
+    "P": "astralis:starwood_planks"
+  },
+  "result": {
+    "id": "astralis:starwood_slab",
+    "count": 6
+  }
+}

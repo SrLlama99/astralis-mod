@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "astralis:starwood_log",
+    "astralis:starwood_planks",
+    "astralis:starwood_stairs",
+    "astralis:starwood_slab"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "astralis:astralite_block"
+  ],
+  "result": {
+    "id": "astralis:astralite_ingot",
+    "count": 9
+  }
+}

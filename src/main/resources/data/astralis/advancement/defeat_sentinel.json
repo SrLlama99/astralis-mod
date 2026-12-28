@@ -1,0 +1,27 @@
+{
+  "parent": "astralis:enter_astral_rift",
+  "display": {
+    "icon": {
+      "id": "astralis:heart_of_the_cosmos"
+    },
+    "title": {
+      "translate": "advancements.astralis.defeat_sentinel.title"
+    },
+    "description": {
+      "translate": "advancements.astralis.defeat_sentinel.description"
+    },
+    "frame": "challenge"
+  },
+  "criteria": {
+    "heart": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "astralis:heart_of_the_cosmos"
+          }
+        ]
+      }
+    }
+  }
+}

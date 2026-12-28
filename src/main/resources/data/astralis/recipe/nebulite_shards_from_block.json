@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "astralis:nebulite_block"
+  ],
+  "result": {
+    "id": "astralis:nebulite_shard",
+    "count": 4
+  }
+}

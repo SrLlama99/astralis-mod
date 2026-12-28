@@ -1,0 +1,27 @@
+{
+  "parent": "astralis:root",
+  "display": {
+    "icon": {
+      "id": "astralis:starforge_altar"
+    },
+    "title": {
+      "translate": "advancements.astralis.starforge_altar.title"
+    },
+    "description": {
+      "translate": "advancements.astralis.starforge_altar.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "altar": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "astralis:starforge_altar"
+          }
+        ]
+      }
+    }
+  }
+}
